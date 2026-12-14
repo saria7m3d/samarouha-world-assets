@@ -1,0 +1,13 @@
+{
+  "id": "omdurman",
+  "name": "أم درمان",
+  "version": 1,
+  "minWorldVersion": 1,
+  "url": "https://github.com/saria7m3d/samarouha-world-assets/releases/download/world-pack-v1/world-pack-v1.zip",
+  "sizeBytes": 148585,
+  "sha256": "c044dc6068ccfbff4dafa2a568cc836207a58f50338f55b0ef2fecb5d47abde0",
+  "files": [
+    { "path": "world.bundle.js", "sizeBytes": 580987, "sha256": "d213352e45a776fe6a694d9d9c279b458889c1e097255355cc46eed3cae07047" },
+    { "path": "LICENSE-three.txt", "sizeBytes": 1081, "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc" }
+  ]
+}
